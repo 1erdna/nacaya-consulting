@@ -1,0 +1,156 @@
+{
+  "services": [
+    [
+      "government",
+      "Public Governance & Institutional Development",
+      "Identify where decisions stall, clarify who is responsible and redesign how offices work together.",
+      "A review of mandates and workflows, a map of overlapping functions and a phased plan for staff development.",
+      "Government agencies, local government units and nonprofit organizations."
+    ],
+    [
+      "policy",
+      "Public Policy & Legislative Development",
+      "Test a proposed policy against the problem residents face, then turn the findings into language a council can debate.",
+      "An options paper, a draft ordinance, consultation notes and indicators for reviewing the policy after adoption.",
+      "Local councils, legislative committees and policy teams."
+    ],
+    [
+      "plan",
+      "Strategic & Development Planning",
+      "Connect land use, sector priorities and public investment to a realistic timetable and budget.",
+      "A facilitated planning workshop, a priority investment list and a results framework with responsible offices.",
+      "Provincial, city and municipal planning offices, universities and development partners."
+    ],
+    [
+      "shield",
+      "Disaster Risk Reduction & Climate Resilience",
+      "Review how communities prepare for hazards and coordinate before, during and after a disaster.",
+      "A preparedness assessment, a coordination plan for response teams and a recovery planning workshop.",
+      "Disaster risk offices, barangay councils and humanitarian organizations."
+    ],
+    [
+      "partner",
+      "Public-Private Partnerships & Investment Promotion",
+      "Assess whether a partnership can meet a public need and how to divide responsibilities between partners.",
+      "A project screening framework, an investment policy review and a stakeholder consultation plan.",
+      "Local economic enterprise offices, investors and development agencies."
+    ],
+    [
+      "leaf",
+      "Environmental Governance & Sustainable Development",
+      "Bring waste management, watershed protection, renewable energy and energy efficiency into local plans.",
+      "A policy review, a local environmental action plan and measures for tracking implementation.",
+      "Environment offices, utilities, civil society groups and private enterprises."
+    ],
+    [
+      "people",
+      "Executive Leadership & Capacity Building",
+      "Build workshops around real decisions that managers and elected officials face in public service.",
+      "A training needs assessment, facilitated case discussions, coaching and a workplace action plan.",
+      "Public executives, universities, human resource teams and civic leaders."
+    ],
+    [
+      "chart",
+      "Project Management, Monitoring & Evaluation",
+      "Define what a project should change, how the team will deliver it and what evidence will show progress.",
+      "A project design, milestone schedule, risk register and monitoring framework with reporting templates.",
+      "Project teams, donor agencies, NGOs and program managers."
+    ]
+  ],
+  "legislation": [
+    [
+      "Institutional development",
+      "City offices and public services",
+      "Dr. Nacaya helped advance the creation of offices for economic enterprises and for management information systems and innovation. These measures assigned responsibility for city services to dedicated teams."
+    ],
+    [
+      "Disaster risk governance",
+      "A permanent disaster risk department",
+      "He supported the creation of Cagayan de Oro’s City Disaster Risk Reduction and Management Department to give preparedness, response and recovery a permanent place in city administration."
+    ],
+    [
+      "Environmental governance",
+      "Solid waste and ecological rehabilitation",
+      "He advanced the Ten-Year Solid Waste Management Plan and legislation providing ₱10 million annually for environmental rehabilitation and ecological development."
+    ],
+    [
+      "Economic development",
+      "Partnerships and public markets",
+      "He advanced the Public-Private Partnership for the People (P4) Ordinance and worked on reforms to improve the financial performance of public markets."
+    ],
+    [
+      "Transportation and public utilities",
+      "City Traffic Code and water access",
+      "As chair of the Committee on Public Utilities, he authored the Cagayan de Oro Traffic Code and advanced measures to improve water service in upland barangays."
+    ],
+    [
+      "Social development",
+      "Protection and access to education",
+      "His legislative portfolio includes local codes addressing children, youth, women and scholarships. These measures set out how the city supports residents at different stages of life."
+    ],
+    [
+      "Animal welfare",
+      "Local animal protection policies",
+      "His council work included animal welfare measures addressing the city’s role in animal protection and the responsibilities of animal owners."
+    ]
+  ],
+  "research": [
+    [
+      "Disaster prevention and mitigation in river basin communities",
+      "International Handbook of Disaster Research · Springer",
+      "https://link.springer.com/rwe/10.1007/978-981-16-8800-3_57-1"
+    ],
+    [
+      "Disaster preparedness in the Tagoloan River Basin",
+      "Cognizance Journal of Multidisciplinary Studies · 2023",
+      "https://cognizancejournal.com/vol3issue10/V3I1011.pdf"
+    ],
+    [
+      "Barangay disaster response in the southern Philippines",
+      "American Journal of Environment and Climate · 2023",
+      "https://doi.org/10.54536/ajec.v2i3.2169"
+    ]
+  ],
+  "columns": [
+    [
+      "Traffic Congestion Is Predictable",
+      "Transport · Mindanao Daily News",
+      "https://mindanaodailynews.com/traffic-congestion-is-predictable-why-science-must-drive-traffic-management/"
+    ],
+    [
+      "Education Is Everybody’s Responsibility",
+      "Education · Mindanao Daily News",
+      "https://mindanaodailynews.com/education-is-everybodys-responsibility-why-local-governments-must-do-more-than-build-classrooms/"
+    ],
+    [
+      "Ridge-to-Reef",
+      "Environment · Mindanao Daily News",
+      "https://mindanaodailynews.com/ridge-to-reef-one-strategy-multiple-solutions-for-farms-floods-fisheries-and-local-development/"
+    ],
+    [
+      "What Cremona, Italy, Taught Me About Roundabouts",
+      "Urban planning · Mindanao Daily News",
+      "https://mindanaodailynews.com/what-cremona-italy-taught-me-about-roundabouts-a-lesson-for-cagayan-de-oro/"
+    ],
+    [
+      "PRIME-HRM",
+      "Public administration · Mindanao Daily News",
+      "https://mindanaodailynews.com/prime-hrm-raising-the-standard-of-human-resource-governance-in-lgus/"
+    ],
+    [
+      "Third Places",
+      "Community life · Mindanao Daily News",
+      "https://mindanaodailynews.com/third-places-the-missing-piece-in-philippine-urban-development/"
+    ],
+    [
+      "Institutionalizing the Cagayan de Oro River Basin Management Board",
+      "Water governance · Mindanao Daily News",
+      "https://mindanaodailynews.com/institutionalizing-the-cagayan-de-oro-river-basin-management-board-from-coordination-to-a-permanent-institution/"
+    ],
+    [
+      "Simbang Gabi",
+      "Faith · Mindanao Daily News",
+      "https://mindanaodailynews.com/simbang-gabi-nine-days-of-faith-hope-and-welcoming-christ-into-our-lives/"
+    ]
+  ]
+}

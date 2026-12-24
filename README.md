@@ -1,2 +1,24 @@
-# nacaya-consulting
-Nacaya Public SectoralDev Consulting — Dr. Ian Mark Q. Nacaya’s professional profile, consulting services and published work.
+# Nacaya Public SectoralDev Consulting
+
+Professional website for Dr. Ian Mark Q. Nacaya, CESE. The site includes his public profile, legislative portfolio, consulting services, research, and N Insights columns.
+
+[Website](https://ian-nacaya.ableowl9.chatgpt.site) · [GitHub Pages](https://1erdna.github.io/nacaya-consulting/)
+
+## Development
+
+Edit the page templates in `build.js` and the service and publication entries in `data.json`. Styles and browser behavior live in `docs/style.css` and `docs/ui.js`.
+
+```sh
+node build.js
+python3 -m http.server 8000 --directory docs
+```
+
+Open [localhost:8000](http://localhost:8000). No package installation is required.
+
+## Publishing
+
+GitHub Pages serves `/docs` on the `main` branch. Commit the regenerated pages alongside template changes. The ChatGPT Sites deployment is managed separately.
+
+Contact actions prepare an email in the visitor’s mail app. The website has no submissions database. Keep private records out of the repository and use only the public PDFs for downloads.
+
+Font licenses are included in `docs/fonts`.
