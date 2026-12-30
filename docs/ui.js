@@ -11,7 +11,7 @@ function expand(){const d=document.getElementById(location.hash.slice(1));if(d?.
 expand();window.addEventListener('hashchange',expand);
 // Reset an open menu on navigation, screen rotation or history restoration.
 window.addEventListener('pageshow',()=>mobile(false));
-matchMedia('(max-width:1060px)').addEventListener('change',()=>mobile(false));
+matchMedia('(max-width:1020px)').addEventListener('change',()=>mobile(false));
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
   const observer=new IntersectionObserver(entries=>{
     for(const {target,isIntersecting} of entries) {

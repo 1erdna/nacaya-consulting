@@ -1,11 +1,6 @@
 const fs=require('fs'), {pillars,legislation,research,columns}=require('./data.json');
 const company="Nacaya Public-SectoralDev Consulting", doc="Dr. Ian Mark Q. Nacaya, CESE", email="nacayainsights@gmail.com";
 const paths={
-research:'M3 3h19v22H3zM7 8h11M7 12h6M7 16h3M7 20h2M19 27a7 7 0 1 0 0-14 7 7 0 1 0 0 14ZM24 25l6 6M16 20l2 2 4-5',
-institution:'M1 10 16 2l15 8v2H1zM5 15v10m7-10v10m8-10v10m7-10v10M3 27h26M1 30h30M15 8h2',
-growth:'M2 29h28M6 25v-6h4v6m4 0V14h4v11m4 0V10h4v15M2 15C10 13 19 9 25 2M17 3l8-1 1 6',
-book:'M12 6C8 3 4 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-2-1-6-1-10 2v15',
-
 government:'M2 9h20L12 3 2 9Zm2 2v7m5-7v7m6-7v7m5-7v7M3 20h18M1 22h22M12 6v.1',
 policy:'M4 3h12v5M4 3v17h12v-4M7 7h5m-5 4h3m1 5 1-4 8-8 3 3-8 8-4 1Zm7-10 3 3',
 plan:'M2 4l7-2 6 3 7-2v16l-7 2-6-3-7 2V4Zm7-2v16m6-13v16M5 10l2 1m4-2 2-1m4 5 3-3',
@@ -17,7 +12,7 @@ chart:'M2 2v19h20M6 17v-5m5 5V9m5 8v-4m5 4V6M5 9l6-5 5 4 6-6',
 down:'M6 9l6 6 6-6',file:'M5 2h9l5 5v15H5zM14 2v6h5m-10 4h6m-6 4h6',
 calendar:'M3 5h18v16H3zM7 2v6m10-6v6M3 10h18M8 15h2m4 0h2',
 mail:'M2 4h20v16H2zM2 5l10 8L22 5',menu:'M2 5h20M2 12h20M2 19h20',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'};
-const icon=n=>`<svg class="i ${n}" aria-hidden="true" viewBox="0 0 ${["research","institution","growth"].includes(n)?"32 32":"24 24"}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[n]}"/></svg>`;
+const icon=n=>`<svg class="i ${n}" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[n]}"/></svg>`;
 const logo=`<a class="logo" href="./" aria-label="${company} home"><img width="54" height="58" src="mark.svg" alt=""><span>NACAYA<small>Public-SectoralDev Consulting</small></span></a>`;
 const nav=[
 ["Home","./"],["About Us","about",["Firm Profile","about"],["Mission & Vision","about#mission"],["Principal Consultant","profile"],["Executive Résumé","profile#resume"]],
@@ -26,7 +21,7 @@ const nav=[
 ["Knowledge Hub","knowledge",["Research & Publications","knowledge"],["Policy Briefs","knowledge#briefs"],["N Insights","knowledge#insights"],["Learning Resources","knowledge#learning"]],
 ["Advocacies","advocacies"],["Contact","contact"]];
 const btn=(label,path,kind="",symbol="")=>`<a class="btn ${kind}" href="${path}">${symbol?icon(symbol):''}${label}</a>`;
-const request=btn('Request a Consultation','contact?type=consultation','primary','calendar'),resume=btn('Executive Résumé','profile#resume','outline','file'),firm='<a href="Firm-Profile.pdf?v=ysalina" class="btn" download>Download Corporate Magazine (PDF)</a>';
+const request=btn('Request a Consultation','contact?type=consultation','gold','calendar'),resume=btn('View Executive Résumé','profile#resume','line','file'),firm='<a href="Firm-Profile.pdf?v=ysalina" class="btn" download>Download Corporate Magazine (PDF)</a>';
 const lead=(k,title,description)=>`<section class="lead"><div class="wrap"><div class="label">${k}</div><h1>${title}</h1><p>${description}</p></div></section>`;
 const section=(id,k,title,body,tone='')=>`<section class="block ${tone}" id="${id}"><div class="wrap"><div class="label">${k}</div><h2>${title}</h2>${body}</div></section>`;
 const cards=items=>`<div class="cards">${items.map(([title,desc,link])=>`<article><h3>${title}</h3><p>${desc}</p>${link||""}</article>`).join('')}</div>`;
@@ -38,42 +33,28 @@ let header=nav.map(([label,url,...sub])=>{
 let active=slug==url||slug=='profile'&&url=='about'||slug=='index'&&url=='./';
 return sub.length?`<div class="group"><button aria-controls="menu-${url}" class="${active?'active':''}" aria-expanded="false">${label}${icon('down')}</button><div id="menu-${url}" class="drop">${sub.map(([l,p])=>`<a href="${p}">${l}</a>`).join('')}</div></div>`:`<a class="${active?'active ':''}${url=='contact'?'contactBtn':''}" href="${url}">${label}</a>`}).join('');
 fs.writeFileSync('docs/'+slug+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | ${company}</title>
-<meta name="description" content="Governance, policy, planning and capacity building with Dr. Ian Mark Q. Nacaya in Cagayan de Oro City, Philippines."><meta name="theme-color" content="#102b3e"><link rel="preload" href="fonts/CormorantGaramond_700Bold.woff" as="font" type="font/woff" crossorigin><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="ui.js"></script></head>
-<body class="page-${slug}"><a href="#main" class="skip">Skip to content</a><header><div class="wrap bar">${logo}<button id="toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button><nav id="nav" aria-label="Primary">${header}</nav></div></header>
+<meta name="description" content="Governance, policy, planning and capacity building with Dr. Ian Mark Q. Nacaya in Cagayan de Oro City, Philippines."><meta name="theme-color" content="#071d33"><link rel="preload" href="fonts/CormorantGaramond_700Bold.woff" as="font" type="font/woff" crossorigin><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=classic"><script defer src="ui.js?v=classic"></script></head>
+<body><a href="#main" class="skip">Skip to content</a><header><div class="wrap bar">${logo}<button id="toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">${icon('menu')}</button><nav id="nav" aria-label="Primary">${header}</nav></div></header>
 <main id="main">${body}</main>
 ${slug=='contact'?'':`<aside><div class="wrap"><h2>Work with us</h2>${actions(request,btn("Partner With Us","contact?type=partnership","line"))}</div></aside>`}
-<footer><div class="wrap"><div>${logo}<p>Cagayan de Oro City, Philippines</p><a href="mailto:${email}">${email}</a></div><div><b>Consulting</b><a href="about">About the firm</a><a href="services">Our services</a><a href="contact?type=proposal">Request a Proposal</a></div><div><b>Dr. Nacaya</b><a href="profile">Executive profile</a><a href="portfolio">Legislative work</a><a href="knowledge#insights">N Insights</a></div><div><b>Downloads</b><a href="Executive-Resume.pdf" download>Executive résumé (PDF)</a><a href="Firm-Profile.pdf?v=ysalina" download>Corporate magazine (PDF)</a></div></div><div class="wrap legal"><div class="photoCredit"><a href="https://commons.wikimedia.org/wiki/File:CDO_River%2C_Gov._Ysalina_Bridge_drone_%28Cagayan_De_Oro_City%3B_03-19-2026%29.jpg">Cagayan de Oro River and Ysalina Bridge</a> by Patrickroque01, Wikimedia Commons. Photo and responsive crops under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized for the web.</div>© 2026 ${company}<a href="#main">Back to top</a></div></footer></body></html>`.replace(/href="(profile|contact|about|knowledge|portfolio|services|advocacies)(?=["?#])/g,'href="$1.html'));
+<footer><div class="wrap"><div>${logo}<p>Cagayan de Oro City, Philippines</p><a href="mailto:${email}">${email}</a></div><div><b>Consulting</b><a href="about">About the firm</a><a href="services">Our services</a><a href="contact?type=proposal">Request a Proposal</a></div><div><b>Dr. Nacaya</b><a href="profile">Executive profile</a><a href="portfolio">Legislative work</a><a href="knowledge#insights">N Insights</a></div><div><b>Downloads</b><a href="Executive-Resume.pdf" download>Executive résumé (PDF)</a><a href="Firm-Profile.pdf?v=ysalina" download>Corporate magazine (PDF)</a></div></div><div class="wrap legal"><div class="photoCredit"><a href="https://commons.wikimedia.org/wiki/File:CDO_River%2C_Gov._Ysalina_Bridge_drone_%28Cagayan_De_Oro_City%3B_03-19-2026%29.jpg">Cagayan de Oro River and Ysalina Bridge</a> on the magazine cover by Patrickroque01, Wikimedia Commons. Photo and responsive crops under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized for the web.</div>© 2026 ${company}<a href="#main">Back to top</a></div></footer></body></html>`.replace(/href="(profile|contact|about|knowledge|portfolio|services|advocacies)(?=["?#])/g,'href="$1.html'));
 }
 const magazine=`<section class="edition">
   <div class="wrap">
     <a class="cover" href="Firm-Profile.pdf?v=ysalina" aria-label="Read the NPSdC corporate magazine"><img loading="lazy" width="630" height="890" src="magazine.webp?v=ysalina" alt="NPSdC corporate magazine featuring Ysalina Bridge over the Cagayan de Oro River"></a>
     <div><div class="label">December 2026 edition</div><h2>NPSdC Corporate Magazine</h2>
     <p>Meet the principal consultant and explore the three pillars, 12 thematic areas and proposed N Insights frameworks in the full 12-page magazine.</p>
-    ${actions(btn('Read Magazine','Firm-Profile.pdf?v=ysalina','primary','book'),'<a class="btn line" href="Firm-Profile.pdf?v=ysalina" download>Download PDF</a>')}</div>
+    ${actions(btn('Read Magazine','Firm-Profile.pdf?v=ysalina','gold','file'),'<a class="btn line" href="Firm-Profile.pdf?v=ysalina" download>Download PDF</a>')}</div>
   </div>
 </section>`;
-page("index",doc,`<section class="hero">
-  <div class="landscape"><picture><source media="(max-width: 700px)" srcset="ysalina-bridge-small.webp"><img fetchpriority="high" src="ysalina-bridge.webp" width="1600" height="1200" alt="Aerial view of Governor Ysalina Bridge over the Cagayan de Oro River"></picture></div>
-  <div class="wrap intro">
-    <div class="copy"><div class="label">Our mandate</div>
-      <h1><span>Transforming Governance.</span> <span>Strengthening Institutions.</span> <span>Advancing Sustainable<br>Development.</span></h1>
-      <p>NPSdC helps local governments and development partners improve public services, strengthen their teams and plan for resilient communities.</p>
-      ${actions(request,resume)}
-    </div>
-    <a class="signature" href="profile">
-      <img src="ian-small.webp" width="300" height="400" alt="">
-      <span><strong>${doc}</strong><small>Principal Consultant</small></span>
-    </a>
-  </div>
-</section>
-<div class="principles"><div class="wrap">
-  <div>${icon('research')}Evidence-Informed</div>
-  <div>${icon('institution')}Institution-Centered</div>
-  <div>${icon('growth')}Development-Driven</div>
-</div></div>
-<section class="block first" id="pillars"><div class="wrap"><div class="row"><div><div class="label">Consulting services</div><h2>Three Strategic Pillars</h2></div>${btn('View All 12 Thematic Areas','services#areas','outline','grid')}</div>
+page("index",doc,`<section class="hero"><div class="photo"><img fetchpriority="high" src="ian-nacaya.jpg" alt="Dr. Ian Mark Q. Nacaya"></div><div class="sky"></div><div class="wrap intro">
+<div class="copy"><h1>Transforming Governance.<br>Strengthening Institutions.<br><em>Advancing Sustainable<br>Development.</em></h1>
+<p>NPSdC helps local governments and development organizations improve public services, build stronger teams and plan for resilient communities.</p>
+${actions(request,resume)}</div>
+<a class="signature" href="profile"><strong>${doc}</strong><span>Principal Consultant</span></a></div></section>
+<section class="block first" id="pillars"><div class="wrap"><div class="row"><div><div class="label">NPSdC consulting services</div><h2>Three Strategic Pillars</h2></div>${btn('View All 12 Thematic Areas','services#areas','outline','grid')}</div>
 <div class="expertise">${pillars.map(p=>`<a class="${p.id}" href="services#${p.id}">${icon(p.icon)}<h3>${p.title}</h3><p>${p.description}</p><span>Explore ${p.areas.length} thematic areas</span></a>`).join('')}</div></div></section>
-<section class="block muted"><div class="wrap founder"><img src="ian-nacaya.jpg" alt="Dr. Ian Mark Q. Nacaya" loading="lazy" width="1086" height="1448"><div><div class="label">Principal consultant</div><h2>Dr. Ian Mark Q. Nacaya</h2><p>From Barangay Nazareth to six terms on the Cagayan de Oro City Council, Dr. Nacaya has worked on decisions that shape daily life, from access to water to how communities prepare for floods.</p><p>He brings that experience to public administration classrooms and to the organizations he advises.</p>${actions(btn('Executive Profile','profile'),btn('Legislative Work','portfolio','outline'))}<blockquote>“After years in public service, I remain convinced that development should ultimately be measured by its impact on people, not merely by completed projects.”<cite>Dr. Ian Mark Q. Nacaya · <a href="${columns[1][2]}">N Insights</a></cite></blockquote></div></div></section>
+<section class="block muted"><div class="wrap split"><div><div class="label">Principal consultant</div><h2>Dr. Ian Mark Q. Nacaya</h2><p>From Barangay Nazareth to six terms on the Cagayan de Oro City Council, Dr. Nacaya has worked on decisions that shape daily life, from access to water to how communities prepare for floods.</p><p>He brings that experience to public administration classrooms and to the organizations he advises.</p>${actions(btn('Executive Profile','profile'),btn('Legislative Work','portfolio','outline'))}</div><blockquote>“After years in public service, I remain convinced that development should ultimately be measured by its impact on people, not merely by completed projects.”<cite>Dr. Ian Mark Q. Nacaya · <a href="${columns[1][2]}">N Insights</a></cite></blockquote></div></section>
 ${section('writing','Knowledge hub','N Insights',links(columns.slice(0,3))+actions(btn("Explore Publications","knowledge","outline"))) }${magazine}`);
 
 page('about','About Us',lead('About us',company,'Based in Cagayan de Oro City, NPSdC advises government agencies, local governments and development partners on policy, planning and public services.')+
@@ -111,7 +92,7 @@ const history=[
 ['2004–2013 and 2016–2025','City Councilor, Cagayan de Oro','Served six elected terms, including three as Majority Floor Leader in 2010–2013 and 2016–2022. He chaired the Public Utilities Committee from 2004 to 2010 and the People’s Law Enforcement Board from 2007 to 2013. His other committee assignments included planning, laws and rules, public safety and economic enterprises.'],
 ['1997–2004','Punong Barangay, Nazareth','Led frontline services, health programs and barangay justice. As city president of the Liga ng mga Barangay from 2001 to 2004, he represented barangays on the City Council.'],
 ['1992–1996','Youth leadership','Served as SK chairperson of Nazareth and, from 1993, as city federation president and regional chairman in Northern Mindanao. He represented young people on the City Council from 1993 to 1996.']];
-page('profile','Executive Profile',`<section class="profileIntro"><div class="wrap bio"><img src="ian-nacaya.jpg" width="1086" height="1448" alt="${doc}"><div><div class="label">Founder & Principal Governance Consultant</div><h1>${doc}</h1><h3>Doctor of Public Administration</h3><p>Dr. Nacaya is a former Cagayan de Oro City Councilor, public administration professor and researcher. His doctoral work examined how barangay disaster committees in the Tagoloan River Basin carry out their responsibilities.</p>${actions(btn('View Executive Résumé','Executive-Resume.pdf'),'<a class="btn outline" href="Executive-Resume.pdf" download>Download PDF · 2 pages</a>')}</div></div></section>`+
+page('profile','Executive Profile',`<section class="block muted"><div class="wrap bio"><img src="ian-nacaya.jpg" alt="${doc}"><div><div class="label">Founder & Principal Governance Consultant</div><h1>${doc}</h1><h3>Doctor of Public Administration</h3><p>Dr. Nacaya is a former Cagayan de Oro City Councilor, public administration professor and researcher. His doctoral work examined how barangay disaster committees in the Tagoloan River Basin carry out their responsibilities.</p>${actions(btn('View Executive Résumé','Executive-Resume.pdf'),'<a class="btn outline" href="Executive-Resume.pdf" download>Download PDF · 2 pages</a>')}</div></div></section>`+
 section('resume','December 2026','Executive Résumé',`<div class="experience">
 <div><strong>24 years</strong>on the City Council, including 18 elected and six ex officio</div>
 <div><strong>9 years</strong>as Majority Floor Leader during three council terms</div>
