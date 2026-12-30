@@ -1,61 +1,101 @@
 {
-  "services": [
-    [
-      "government",
-      "Public Governance & Institutional Development",
-      "Identify where decisions stall, clarify who is responsible and redesign how offices work together.",
-      "A review of mandates and workflows, a map of overlapping functions and a phased plan for staff development.",
-      "Government agencies, local government units and nonprofit organizations."
-    ],
-    [
-      "policy",
-      "Public Policy & Legislative Development",
-      "Test a proposed policy against the problem residents face, then turn the findings into language a council can debate.",
-      "An options paper, a draft ordinance, consultation notes and indicators for reviewing the policy after adoption.",
-      "Local councils, legislative committees and policy teams."
-    ],
-    [
-      "plan",
-      "Strategic & Development Planning",
-      "Connect land use, sector priorities and public investment to a realistic timetable and budget.",
-      "A facilitated planning workshop, a priority investment list and a results framework with responsible offices.",
-      "Provincial, city and municipal planning offices, universities and development partners."
-    ],
-    [
-      "shield",
-      "Disaster Risk Reduction & Climate Resilience",
-      "Review how communities prepare for hazards and coordinate before, during and after a disaster.",
-      "A preparedness assessment, a coordination plan for response teams and a recovery planning workshop.",
-      "Disaster risk offices, barangay councils and humanitarian organizations."
-    ],
-    [
-      "partner",
-      "Public-Private Partnerships & Investment Promotion",
-      "Assess whether a partnership can meet a public need and how to divide responsibilities between partners.",
-      "A project screening framework, an investment policy review and a stakeholder consultation plan.",
-      "Local economic enterprise offices, investors and development agencies."
-    ],
-    [
-      "leaf",
-      "Environmental Governance & Sustainable Development",
-      "Bring waste management, watershed protection, renewable energy and energy efficiency into local plans.",
-      "A policy review, a local environmental action plan and measures for tracking implementation.",
-      "Environment offices, utilities, civil society groups and private enterprises."
-    ],
-    [
-      "people",
-      "Executive Leadership & Capacity Building",
-      "Build workshops around real decisions that managers and elected officials face in public service.",
-      "A training needs assessment, facilitated case discussions, coaching and a workplace action plan.",
-      "Public executives, universities, human resource teams and civic leaders."
-    ],
-    [
-      "chart",
-      "Project Management, Monitoring & Evaluation",
-      "Define what a project should change, how the team will deliver it and what evidence will show progress.",
-      "A project design, milestone schedule, risk register and monitoring framework with reporting templates.",
-      "Project teams, donor agencies, NGOs and program managers."
-    ]
+  "pillars": [
+    {
+      "id": "governance",
+      "icon": "government",
+      "title": "Transforming Governance",
+      "description": "Policy reforms, responsive governance and effective public service delivery.",
+      "areas": [
+        [
+          "government",
+          "Public Governance and Administrative Reform",
+          "Trace the steps residents take to get a service. Identify delays, clarify who makes each decision and give residents a way to report problems.",
+          "Governance assessment, reform roadmap and service-improvement recommendations."
+        ],
+        [
+          "policy",
+          "Public Policy, Legislative and Regulatory Development",
+          "Review existing regulations, consult the people affected and draft an ordinance or policy that public offices can implement and evaluate.",
+          "Policy brief, draft ordinance or regulatory instrument, and implementation guidance."
+        ],
+        [
+          "plan",
+          "Strategic and Sectoral Development Planning",
+          "Bring agencies and communities together to rank investments, align sector plans with the budget and adapt the Sustainable Development Goals to local needs.",
+          "Strategic plan, sector strategy, investment priorities and action roadmap."
+        ]
+      ]
+    },
+    {
+      "id": "institutions",
+      "icon": "people",
+      "title": "Strengthening Institutions",
+      "description": "Organizational excellence, strategic leadership and institutional sustainability.",
+      "areas": [
+        [
+          "organization",
+          "Organizational Development and Institutional Strengthening",
+          "Compare what each office is required to do with how it works today. Identify overlapping duties, gaps in staffing and changes teams can put into practice.",
+          "Institutional diagnostic report, organizational improvement plan and change roadmap."
+        ],
+        [
+          "people",
+          "Executive Leadership and Human Capital Development",
+          "Use decisions managers face at work to design leadership workshops, coaching and mentoring. Identify skills that future leaders will need.",
+          "Leadership modules, capacity-building plan and competency-development recommendations."
+        ],
+        [
+          "chart",
+          "Project and Program Management, Monitoring and Evaluation",
+          "Define what a project should change and how the team will measure it. Plan delivery, evaluation and the handover when project funding ends.",
+          "Project design, results framework, MEL plan and program implementation roadmap."
+        ],
+        [
+          "partner",
+          "Strategic Partnerships, PPP and Resource Mobilization",
+          "Assess public-private partnership options, clarify what each partner can contribute and turn project ideas into proposals for donors or investors.",
+          "Partnership strategy, concept notes, proposals and indicative resource-mobilization roadmap."
+        ]
+      ]
+    },
+    {
+      "id": "development",
+      "icon": "leaf",
+      "title": "Advancing Sustainable Development",
+      "description": "Resilient communities, inclusive growth and environmental stewardship.",
+      "areas": [
+        [
+          "shield",
+          "Disaster Risk Governance and Climate Resilience",
+          "Work with barangays and river basin communities to review how they reduce risk, prepare for disasters, coordinate a response and plan recovery.",
+          "Risk governance assessment, resilience strategy and action plan."
+        ],
+        [
+          "leaf",
+          "Environmental Governance, Climate Action and Energy Transition",
+          "Review local policies on waste, biodiversity and ecosystem restoration. Identify where renewable energy, energy efficiency and climate adaptation fit into public investment plans.",
+          "Environmental policy framework, resilience and energy-mainstreaming roadmap."
+        ],
+        [
+          "mobility",
+          "Sustainable Urban Development, Mobility and Public Utilities",
+          "Examine traffic, transport and water services with residents and utility providers. Identify which problems need a policy change and which need investment.",
+          "Mobility and utility governance assessment, urban policy recommendations and planning roadmap."
+        ],
+        [
+          "economy",
+          "Local Economic Development and Inclusive Growth",
+          "Identify barriers facing local businesses, social enterprises and household livelihoods. Prioritize investments that help more residents participate in the local economy.",
+          "Local economic strategy, enterprise development and investment priorities."
+        ],
+        [
+          "community",
+          "Social Development and Community Empowerment",
+          "Work with community groups to review access to scholarships, youth programs and social protection, with attention to gender equality and groups often left out of planning.",
+          "Inclusive social-development framework and stakeholder-engagement plan."
+        ]
+      ]
+    }
   ],
   "legislation": [
     [
