@@ -23,6 +23,6 @@ Contact actions prepare an email in the visitor’s mail app. The website has no
 
 The two-page executive résumé is in `docs/Executive-Resume.pdf`. The 12-page December 2026 corporate magazine uses the existing `docs/Firm-Profile.pdf` link.
 
-The cover landscape and portrait come from the corporate magazine. Responsive WebP images are served locally. The menu, section reveals and expandable service descriptions use CSS and vanilla JavaScript. Motion respects the visitor’s reduced-motion preference.
+The portrait comes from the corporate magazine. The [drone photograph of Cagayan de Oro River and Governor Ysalina Bridge](https://commons.wikimedia.org/wiki/File:CDO_River%2C_Gov._Ysalina_Bridge_drone_%28Cagayan_De_Oro_City%3B_03-19-2026%29.jpg) is by Patrickroque01 via Wikimedia Commons, taken March 19, 2026. The photograph and its responsive versions are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The original was resized and converted to WebP. CSS crops the photo for each screen and adds gradient overlays. Responsive WebP images are served locally. The menu, section reveals and expandable service descriptions use CSS and vanilla JavaScript. Motion respects the visitor’s reduced-motion preference.
 
 Font licenses are included in `docs/fonts`.

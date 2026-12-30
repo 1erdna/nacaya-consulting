@@ -42,7 +42,7 @@ fs.writeFileSync('docs/'+slug+'.html',`<!doctype html><html lang="en"><head><met
 <body class="page-${slug}"><a href="#main" class="skip">Skip to content</a><header><div class="wrap bar">${logo}<button id="toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button><nav id="nav" aria-label="Primary">${header}</nav></div></header>
 <main id="main">${body}</main>
 ${slug=='contact'?'':`<aside><div class="wrap"><h2>Work with us</h2>${actions(request,btn("Partner With Us","contact?type=partnership","line"))}</div></aside>`}
-<footer><div class="wrap"><div>${logo}<p>Cagayan de Oro City, Philippines</p><a href="mailto:${email}">${email}</a></div><div><b>Consulting</b><a href="about">About the firm</a><a href="services">Our services</a><a href="contact?type=proposal">Request a Proposal</a></div><div><b>Dr. Nacaya</b><a href="profile">Executive profile</a><a href="portfolio">Legislative work</a><a href="knowledge#insights">N Insights</a></div><div><b>Downloads</b><a href="Executive-Resume.pdf" download>Executive résumé (PDF)</a><a href="Firm-Profile.pdf" download>Corporate magazine (PDF)</a></div></div><div class="wrap legal">© 2026 ${company}<a href="#main">Back to top</a></div></footer></body></html>`.replace(/href="(profile|contact|about|knowledge|portfolio|services|advocacies)(?=["?#])/g,'href="$1.html'));
+<footer><div class="wrap"><div>${logo}<p>Cagayan de Oro City, Philippines</p><a href="mailto:${email}">${email}</a></div><div><b>Consulting</b><a href="about">About the firm</a><a href="services">Our services</a><a href="contact?type=proposal">Request a Proposal</a></div><div><b>Dr. Nacaya</b><a href="profile">Executive profile</a><a href="portfolio">Legislative work</a><a href="knowledge#insights">N Insights</a></div><div><b>Downloads</b><a href="Executive-Resume.pdf" download>Executive résumé (PDF)</a><a href="Firm-Profile.pdf" download>Corporate magazine (PDF)</a></div></div><div class="wrap legal"><div class="photoCredit"><a href="https://commons.wikimedia.org/wiki/File:CDO_River%2C_Gov._Ysalina_Bridge_drone_%28Cagayan_De_Oro_City%3B_03-19-2026%29.jpg">Cagayan de Oro River and Ysalina Bridge</a> by Patrickroque01, Wikimedia Commons. Photo and responsive crops under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized for the web.</div>© 2026 ${company}<a href="#main">Back to top</a></div></footer></body></html>`.replace(/href="(profile|contact|about|knowledge|portfolio|services|advocacies)(?=["?#])/g,'href="$1.html'));
 }
 const magazine=`<section class="edition">
   <div class="wrap">
@@ -53,7 +53,7 @@ const magazine=`<section class="edition">
   </div>
 </section>`;
 page("index",doc,`<section class="hero">
-  <div class="landscape"><picture><source media="(max-width: 700px)" srcset="river-valley-small.webp"><img fetchpriority="high" src="river-valley.webp" width="1122" height="1402" alt=""></picture></div>
+  <div class="landscape"><picture><source media="(max-width: 700px)" srcset="ysalina-bridge-small.webp"><img fetchpriority="high" src="ysalina-bridge.webp" width="1600" height="1200" alt="Aerial view of Governor Ysalina Bridge over the Cagayan de Oro River"></picture></div>
   <div class="wrap intro">
     <div class="copy"><div class="label">Our mandate</div>
       <h1><span>Transforming Governance.</span> <span>Strengthening Institutions.</span> <span>Advancing Sustainable<br>Development.</span></h1>
