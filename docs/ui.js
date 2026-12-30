@@ -9,6 +9,21 @@ document.addEventListener('focusin',e=>{if(!e.target.closest('header'))mobile(fa
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const b=groups.find(x=>x.getAttribute('aria-expanded')==='true');if(b){close();b.focus()}else if(nav.classList.contains('show')){mobile(false);toggle.focus()}}});
 function expand(){const d=document.getElementById(location.hash.slice(1));if(d?.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
 expand();window.addEventListener('hashchange',expand);
+// Reset an open menu on navigation, screen rotation or history restoration.
+window.addEventListener('pageshow',()=>mobile(false));
+matchMedia('(max-width:1060px)').addEventListener('change',()=>mobile(false));
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches) {
+  const observer=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries) {
+      if(!isIntersecting) continue;
+      observer.unobserve(target);
+      if(!target.matches(':focus-within,:target') && !target.querySelector(':target')) target.classList.add('reveal');
+    }
+  },{rootMargin:'0px 0px 28px 0px'});
+  for(const el of document.querySelectorAll('.block>.wrap,.pillar,.edition>.wrap,aside>.wrap')) {
+    if(el.getBoundingClientRect().top > window.innerHeight) observer.observe(el);
+  }
+}
 const form=document.querySelector('form');
 if(form){
 const params=new URLSearchParams(location.search), f=form.elements, status=form.querySelector('output');

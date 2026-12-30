@@ -23,4 +23,6 @@ Contact actions prepare an email in the visitor’s mail app. The website has no
 
 The two-page executive résumé is in `docs/Executive-Resume.pdf`. The 12-page December 2026 corporate magazine uses the existing `docs/Firm-Profile.pdf` link.
 
+The cover landscape and portrait come from the corporate magazine. Responsive WebP images are served locally. The menu, section reveals and expandable service descriptions use CSS and vanilla JavaScript. Motion respects the visitor’s reduced-motion preference.
+
 Font licenses are included in `docs/fonts`.
